@@ -1,0 +1,28 @@
+{
+  "mcpServers": {
+    "ui-library": {
+      "command": "npx",
+      "args": ["tsx", "src/mcp-server.ts"],
+      "env": {
+        "PROJECT_ID": "ui-lib",
+        "VOYAGE_API_KEY": "your-voyage-api-key-here"
+      }
+    },
+    "auth-library": {
+      "command": "npx",
+      "args": ["tsx", "src/mcp-server.ts"],
+      "env": {
+        "PROJECT_ID": "auth-lib",
+        "VOYAGE_API_KEY": "your-voyage-api-key-here"
+      }
+    },
+    "db-library": {
+      "command": "npx",
+      "args": ["tsx", "src/mcp-server.ts"],
+      "env": {
+        "PROJECT_ID": "db-lib",
+        "VOYAGE_API_KEY": "your-voyage-api-key-here"
+      }
+    }
+  }
+}

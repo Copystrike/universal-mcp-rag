@@ -1,0 +1,15 @@
+{
+    "mcpServers": {
+        "universal-rag": {
+            "command": "bun",
+            "args": [
+                "run",
+                "/home/copystrike/projects/vibe-coding-ai/universal-rag/src/Features/Searching/McpServer.ts"
+            ],
+            "env": {
+                "VOYAGE_API_KEY": "KEY HERE",
+                "PROJECT_ID": "universal-rag"
+            }
+        }
+    }
+}
